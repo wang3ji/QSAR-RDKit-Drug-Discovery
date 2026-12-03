@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/wang3ji/QSAR-RDKit-Drug-Discovery/actions/workflows/ci.yml/badge.svg)](https://github.com/wang3ji/QSAR-RDKit-Drug-Discovery/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.12-blue)
-![License](https://img.shields.io/badge/license-GPL--3.0-blue)
+![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
 Potency models for the human adenosine A2A receptor (CHEMBL251), built to
 answer a question most QSAR studies skip: **the activity column is not the
@@ -38,7 +38,8 @@ Halving the noise to 0.30 cuts false positives from 168 to 73 per 3,995
 compounds screened.
 
 **4. The uncertainty is honest about chemistry it knows, and overconfident
-about chemistry it does not.** Conformal intervals at a nominal 80% level
+about chemistry it does not.** Conformal intervals from the random forest (the
+campaign model) at a nominal 80% level
 cover 86% on a random split, 73% on a scaffold split, and **55% held out by
 publication** — least trustworthy in exactly the situation where a project team
 would most want to rely on them. Reported rather than omitted, because a
@@ -276,7 +277,7 @@ constraint.
 
 Both data snapshots are public, independently curated ChEMBL extracts for
 CHEMBL251 / UniProt P29274, committed with full provenance in
-[`data/raw/PROVENANCE.md`](data/raw/PROVENANCE.md). Code is GPL-3.0; see
+[`data/raw/PROVENANCE.md`](data/raw/PROVENANCE.md). Code is Apache-2.0; see
 [LICENSE](LICENSE).
 
 ## References

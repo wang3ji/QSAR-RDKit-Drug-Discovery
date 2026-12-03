@@ -4,7 +4,7 @@ FROM python:3.12-slim-bookworm
 LABEL org.opencontainers.image.title="a2a-qsar"
 LABEL org.opencontainers.image.description="Lab-in-the-loop QSAR for the adenosine A2A receptor"
 LABEL org.opencontainers.image.source="https://github.com/wang3ji/QSAR-RDKit-Drug-Discovery"
-LABEL org.opencontainers.image.licenses="GPL-3.0"
+LABEL org.opencontainers.image.licenses="Apache-2.0"
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \

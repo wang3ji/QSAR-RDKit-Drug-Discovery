@@ -1,0 +1,4 @@
+# Keep GitHub's language bar on the package, not the exploratory notebooks.
+notebooks/** linguist-vendored
+*.ipynb linguist-documentation
+data/** linguist-generated
